@@ -1,10 +1,8 @@
-# Project Notes: Grade Calculator
-## What I Built
-* Developed a JavaScript grade calculator program that validates student scores, assigns corresponding letter grades, and computes the overall mean score.
+# What I Built
+I built `week05-arrays.js` using array methods like `map`, `filter`, `reduce`, `find`, and `sort` to process student names and scores.
 
-## What Got Me Stuck
-* Encountered minor challenges with loop execution flow and variable scoping/initialization, but researched and worked through the concepts to gain a solid understanding.
+## What Got You Stuck
+I got stuck on line 29 where I was supposed to return the top scorer value.
 
-## Use of AI
-* Used AI as a coding assistant and guide to help structure the functions and ensure alignment with the assignment requirements.Used AI as a coding assistant and guide to help structure the functions and ensure full alignment with the assignment requirements.
-* Shared screenshots and code snippets to debug specific logic issues—such as switching from console.log statements to proper return values—and to confirm the final script execution before submission.
+## AI Usage
+AI was used to assist me by giving instructions and correcting errors I made.
