@@ -1,10 +1,14 @@
-# Assignment Notes - Week 9: Async
+# Week 10 Notes
 
-## What I Built
-A Node script utilizing async/await and try/catch to fetch live public currency data, handle loading states, and format the output gracefully.
+## What I built
+- Updated `package.json` to use ES modules (`"type": "module"`), added a `"start"` script, and installed `chalk`.
+- Created `week10-summary.js` to calculate total bookings and revenue from a list of records.
+- Created `week10-node.js` to read `input.json`, summarise the records, write `report.txt`, and print a colored message with `chalk`.
+- Created `PROPOSAL.md` for my final Node.js command-line project.
 
-## What Got Me Stuck
-Handling async execution order and ensuring errors were properly caught without crashing the main application flow
+## What got me stuck
+- Getting `SyntaxError: Unexpected end of JSON input` when `input.json` was still empty before saving data into it, and making sure `node_modules` is ignored by Git.
 
-## Whether I Used AI
-Yes, used as a structural guide and debugging assistant to ensure proper function naming(fetchData, formatResult)and error-handling requirements per the checker specs.
+## Did I use AI?
+- Yes, I used AI to explain the errors, guide me through ES module imports, and help draft my notes and proposal.
+-

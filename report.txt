@@ -1,0 +1,5 @@
+Booking Summary Report
+----------------------
+Total bookings: 4
+Completed bookings: 3
+Completed revenue: $625
